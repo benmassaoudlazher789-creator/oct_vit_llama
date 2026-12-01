@@ -1,0 +1,12 @@
+torch
+torchvision
+transformers
+accelerate
+bitsandbytes
+scikit-learn
+pillow
+matplotlib
+seaborn
+tqdm
+streamlit
+pyngrok
