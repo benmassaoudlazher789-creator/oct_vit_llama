@@ -1,0 +1,18 @@
+# Dataset (trop lourd pour Git)
+data/
+*.rar
+*.zip
+
+# Environnement Python
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Modèles entraînés
+*.pt
+*.pth
+*.safetensors
+checkpoints/   
+
+
+
