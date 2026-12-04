@@ -42,6 +42,9 @@ Image OCT ──► ViT-Base (fine-tuné) ──► Classe + probabilités
                                               ▼
                                   Application Streamlit
 ```
+- **Vision** : `google/vit-base-patch16-224` (Hugging Face Transformers, PyTorch)
+- **LLM** : `meta-llama/Llama-3.2-3B-Instruct`, chargé en **4 bits** (quantification NF4 avec `bitsandbytes`) pour tenir sur un GPU Colab
+- **Interface** : Streamlit, exposée via un tunnel ngrok
 
 ### Hyperparamètres
 
@@ -111,6 +114,21 @@ git clone https://github.com/benmassaoudlazher789-creator/oct_vit_llama.git
 cd oct_vit_llama
 pip install -r requirements.txt
 ```
+### 🔑 Secrets (Google Colab)
+
+Les tokens ne sont jamais écrits dans le code. Dans Colab, ouvre l'icône 🔑 (**Secrets**) et crée :
+
+| Secret | Usage |
+|--------|-------|
+| `HF_TOKEN` | Token Hugging Face (accès au modèle Llama 3.2) |
+| `NGROK_AUTH_TOKEN` | Token ngrok pour le tunnel de l'application Streamlit |
+
+Active ensuite **Notebook access** pour chaque secret. Le code les lit avec :
+
+```python
+from google.colab import userdata
+hf_token = userdata.get('HF_TOKEN')
+```             
 
 > ⚠️ Llama 3.2 est un modèle à accès restreint : accepte la licence sur Hugging Face et connecte-toi avec `huggingface-cli login`.
 
