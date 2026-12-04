@@ -142,8 +142,8 @@ pip install -r requirements.txt
 ## 👥 Auteurs
 
 - **Lazher Ben Massaoud** — [@benmassaoudlazher789-creator](https://github.com/benmassaoudlazher789-creator)
-- **Iheb** — *(ajoute son nom complet et son lien GitHub)*
+- **Iheb Guerbaa** — [@Ihebguerbaa](https://github.com/Ihebguerbaa)
 
 ## 📄 Licence
 
-*(à choisir : MIT, ou « Projet académique, tous droits réservés »)*
+Projet académique réalisé dans le cadre d'une soutenance. Tous droits réservés.   
